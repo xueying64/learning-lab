@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository Review"
+  short_description: "Review repository quality and GitHub Actions with evidence"
+  default_prompt: "Use $repo-review to review this repository with recommendations appropriate to its purpose."

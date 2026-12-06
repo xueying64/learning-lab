@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning Lab"
+  short_description: "Review learning drafts and sync approved Notion updates"
+  default_prompt: "Use $learning-lab to draft this session's learning log for my review before syncing."

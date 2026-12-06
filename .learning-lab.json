@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "repository": "https://github.com/xueying64/learning-lab",
+  "timezone": "Asia/Singapore",
+  "notion": {
+    "dashboard_page_id": "42ef1ae9-4152-80be-8b31-e51c45a644ee",
+    "data_sources": {
+      "learning_goals": "collection://42ef1ae9-4152-814a-bd57-000bcad764db",
+      "builds": "collection://42ef1ae9-4152-813f-8cec-000bd10a438d",
+      "practice": "collection://42ef1ae9-4152-81a8-bf32-000badbfe2de",
+      "reading": "collection://42ef1ae9-4152-8150-a41c-000b9e0e3ae5",
+      "learning_log": "collection://42ef1ae9-4152-814a-8c0f-000bda3b7588"
+    }
+  },
+  "builds": [
+    {
+      "path": ".",
+      "notion_build_id": "42ef1ae9-4152-8199-94d4-d963a4300d10"
+    }
+  ]
+}

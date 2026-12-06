@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow Review"
+  short_description: "Turn repeated instructions into focused workflow suggestions"
+  default_prompt: "Use $workflow-review to identify recurring instructions and suggest where to preserve them."
