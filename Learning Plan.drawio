@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="9UGx-7CJ26po7PGmZdCu">
+    <mxGraphModel dx="2254" dy="719" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NE9z04u4aH9wJcGRhIei-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Tools" vertex="1">
+          <mxGeometry height="110" width="210" x="270" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Systems" vertex="1">
+          <mxGeometry height="110" width="210" x="530" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;fillColor=#fff2cc;strokeColor=#d6b656;" value="Knowledge Base" vertex="1">
+          <mxGeometry height="110" width="210" x="-170" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Certifications" vertex="1">
+          <mxGeometry height="110" width="210" x="530" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Courses" vertex="1">
+          <mxGeometry height="110" width="210" x="270" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;fillColor=#f8cecc;strokeColor=#b85450;" value="Showcases" vertex="1">
+          <mxGeometry height="110" width="210" x="400" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Builds" vertex="1">
+          <mxGeometry height="110" width="210" x="130" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Evals" vertex="1">
+          <mxGeometry height="110" width="210" x="400" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="NE9z04u4aH9wJcGRhIei-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=16;" value="Results" vertex="1">
+          <mxGeometry height="110" width="210" x="660" y="300" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
